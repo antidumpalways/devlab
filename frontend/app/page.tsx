@@ -24,7 +24,7 @@ export default function HomePage() {
           {/* Charts Section */}
           <section className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="rounded-xl bg-slate-900/50 border border-teal-400/30 p-6 hover:shadow-teal-500/30 transition-all duration-300">
-              <h3 className="text-xl font-bold text-teal-300 mb-4">TPS Over Time</h3>
+              <h3 className="text-xl font-bold text-teal-300 mb-4">Successful TPS Over Time</h3>
               <TPSChart />
             </div>
 
@@ -36,7 +36,7 @@ export default function HomePage() {
 
           <section>
             <div className="rounded-xl bg-slate-900/50 border border-blue-400/30 p-6 hover:shadow-blue-500/30 transition-all duration-300">
-              <h3 className="text-xl font-bold text-blue-300 mb-4">Network Latency</h3>
+              <h3 className="text-xl font-bold text-blue-300 mb-4">Latency Over Time</h3>
               <LatencyChart />
             </div>
           </section>
